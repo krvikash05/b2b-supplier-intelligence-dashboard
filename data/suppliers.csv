@@ -1,0 +1,16 @@
+SupplierID,SupplierName,Category,UnitCost,QualityScore,DeliveryReliability,LeadTime,Capacity,DefectRate
+S001,ABC Metals,Steel,42,95,98,4,600,1.2
+S002,Prime Steel,Steel,39,90,94,6,500,2.5
+S003,Global Alloys,Steel,44,97,99,3,700,0.8
+S004,Rapid Supplies,Electronics,60,91,93,5,400,2.0
+S005,Alpha Components,Electronics,58,96,97,4,550,1.1
+S006,Vertex Manufacturing,Mechanical,48,88,90,7,650,3.2
+S007,Titan Industries,Mechanical,50,94,96,5,750,1.5
+S008,Nova Industrial,Packaging,28,92,95,3,900,1.8
+S009,Zenith Packaging,Packaging,26,89,91,4,850,2.6
+S010,Future Tech Parts,Electronics,63,98,99,2,450,0.6
+S011,Orion Steel,Steel,41,93,96,5,620,1.7
+S012,Delta Industrial,Mechanical,47,91,94,6,700,2.1
+S013,Everest Components,Electronics,57,95,97,3,530,1.0
+S014,BlueLine Supplies,Packaging,30,90,92,5,880,2.3
+S015,Atlas Metals,Steel,43,94,98,4,640,1.4
