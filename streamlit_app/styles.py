@@ -1,113 +1,57 @@
 import streamlit as st
 
-
 def load_css():
-
-    st.markdown("""
-    <style>
-
-    /* Main App */
-    .stApp{
-        background-color:#f7f9fc;
-    }
-
-    /* Hide Streamlit Branding */
-    #MainMenu {visibility:hidden;}
-    footer {visibility:hidden;}
-    header {visibility:hidden;}
-
-    /* Sidebar */
-    section[data-testid="stSidebar"]{
-        background:#1e293b;
-    }
-
-    section[data-testid="stSidebar"] *{
-        color:white;
-    }
-
-    /* Metric Cards */
-    div[data-testid="metric-container"]{
-
-        background:white;
-
-        border-radius:14px;
-
-        padding:18px;
-
-        border:1px solid #e6e6e6;
-
-        box-shadow:0px 3px 12px rgba(0,0,0,0.08);
-
-    }
-
-    div[data-testid="metric-container"]:hover{
-
-        transform:translateY(-3px);
-
-        transition:0.2s;
-
-    }
-
-    /* DataFrame */
-
-    div[data-testid="stDataFrame"]{
-
-        border-radius:12px;
-
-        border:1px solid #ddd;
-
-    }
-
-    /* Buttons */
-
-    .stButton>button{
-
-        border-radius:10px;
-
-        border:none;
-
-        background:#2563eb;
-
-        color:white;
-
-        padding:0.6rem 1.2rem;
-
-    }
-
-    .stDownloadButton>button{
-
-        border-radius:10px;
-
-        background:#059669;
-
-        color:white;
-
-        border:none;
-
-    }
-
-    /* Charts */
-
-    div[data-testid="stPlotlyChart"]{
-
-        background:white;
-
-        padding:10px;
-
-        border-radius:15px;
-
-        box-shadow:0px 3px 10px rgba(0,0,0,.08);
-
-        margin-bottom:15px;
-
-    }
-
-    h1,h2,h3{
-
-        color:#1f2937;
-
-    }
-
-    </style>
-
-    """, unsafe_allow_html=True)
+    """Injects modern, executive styling for procurement dashboard."""
+    st.markdown(
+        """
+        <style>
+        .metric-card {
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            padding: 15px;
+            border-left: 4px solid #1E3A8A;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+            margin-bottom: 10px;
+        }
+        .stTabs [data-baseweb="tab-list"] {
+            gap: 8px;
+        }
+        .stTabs [data-baseweb="tab"] {
+            height: 48px;
+            white-space: pre-wrap;
+            border-radius: 6px 6px 0 0;
+            padding: 10px 18px;
+            font-weight: 600;
+        }
+        .tier-strategic {
+            background-color: #d1fae5;
+            color: #065f46;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+        .tier-cost {
+            background-color: #dbeafe;
+            color: #1e40af;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+        .tier-conditional {
+            background-color: #fef3c7;
+            color: #92400e;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+        .tier-risk {
+            background-color: #fee2e2;
+            color: #991b1b;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+        </style>
+        """,
+        unsafe_allow_html=True
+    )
